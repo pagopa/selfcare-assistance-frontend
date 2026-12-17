@@ -6291,9 +6291,7 @@ vite-tsconfig-paths@^6.1.1:
     tsconfck "^3.0.3"
 
 vite@^8.3.4:
-  version "8.3.4"
-  resolved "https://registry.yarnpkg.com/vite/-/vite-8.3.4.tgz#ba08678ba41ba53f41c251b1772946c27b1c874e"
-  integrity sha512-IftLE8phJhdNRIGNEV4JCCvfNScoZQVfcXaN8TQropWGJtOHcu+iAB9pHcuGvmEb/kddw0LBe/jS8ztdC6xdiQ==
+  version "8.3.7"
   dependencies:
     lightningcss "^1.33.0"
     picomatch "^4.0.7"
